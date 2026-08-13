@@ -1,0 +1,52 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==============================
+# Virtual Environment
+# ==============================
+venv/
+.venv/
+env/
+
+# ==============================
+# YOLO / Training Outputs
+# ==============================
+runs/
+
+# ==============================
+# Datasets
+# ==============================
+data/
+Pothole Detection.v3i.yolov8/
+speed breaker.v2i.yolov8/
+
+# ==============================
+# Large Pretrained Model Weights
+# ==============================
+yolov8n.pt
+yolov8s.pt
+
+# ==============================
+# Empty / Unused Model
+# ==============================
+models/resnet_surface.pth
+
+# ==============================
+# Large Training Logs
+# ==============================
+training_log.txt
+
+# ==============================
+# OS / Editor
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+training_log_final.txt
